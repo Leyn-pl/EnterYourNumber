@@ -1,0 +1,35 @@
+<!doctype html>
+<head>
+    <title>Enter Your Number</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="jquery.js"></script>
+    <script src="main.js"></script>
+</head>
+<body>
+    <h1>Enter Your Number</h1>
+    <br />
+    <div class="container">
+        <div class="box">
+            <button class="fullbox" id="reset">Reset</button>
+        </div>
+        <div class="box">
+            <span class="number">+</span>
+        </div>
+        <div class="box" id="regionbox">
+            <span class="number" id="region">000</span>
+            <br />
+            <button class="small" id="minus">-</button>
+            <button class="small" id="plus">+</button>
+        </div>
+        <div class="box" id="phonebox">
+            <span class="number" id="phone">000 000 0000</span>
+            <br />
+            <button class="medium" id="lower">Lower</button>
+            <button class="medium" id="higher">Higher</button>
+        </div>
+        <div class="box">
+            <button class="fullbox" id="confirm">Confirm</button>
+        </div>
+    </div>
+    <h2 class="result">You've picked your number in <span class="number clicks">0</span> clicks!</>
+</body>
